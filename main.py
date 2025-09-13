@@ -6,6 +6,7 @@ from src.components.datatingestion import DataIngestion
 
 from src.components.datatingestion import DataIngestionArtifact
 from src.components.datatingestion import DataIngestionConfig
+#this is the entry point of our code
 
 
 if __name__=="__main__":
